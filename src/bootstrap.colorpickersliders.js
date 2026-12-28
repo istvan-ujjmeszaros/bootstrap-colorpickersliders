@@ -307,6 +307,10 @@
       }
 
       function hidePopover() {
+        if (!popover_container) {
+          return;
+        }
+
         popover_container.remove();
         popover_container = null;
 
